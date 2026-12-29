@@ -1,4 +1,4 @@
-import { type Operation } from './Task'
+import { type Operation } from './Task.js'
 
 function wait(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms))

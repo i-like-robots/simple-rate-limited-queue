@@ -1,2 +1,2 @@
-export * from './RateLimitedQueue'
-export * from './withRetry'
+export * from './RateLimitedQueue.js'
+export * from './withRetry.js'
