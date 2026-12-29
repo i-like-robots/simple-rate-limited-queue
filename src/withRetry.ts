@@ -1,10 +1,10 @@
-import { type Operation } from './Task.js'
+import type { Operation } from './Task.js'
 
 function wait(ms: number): Promise<void> {
-  return new Promise((resolve) => setTimeout(resolve, ms))
+  return new Promise(resolve => setTimeout(resolve, ms))
 }
 
-export type ShouldRetry = (error: unknown, executions: number) => number | void
+export type ShouldRetry = (error: unknown, executions: number) => number | undefined
 
 export function withRetry<T>(operation: Operation<T>, shouldRetry: ShouldRetry) {
   if (typeof operation !== 'function') {

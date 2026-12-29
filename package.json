@@ -18,8 +18,8 @@
   "scripts": {
     "build": "pkgroll",
     "type-check": "tsc --noEmit",
-    "lint": "eslint .",
-    "format": "prettier $([ $CI ] && echo '--check' || echo '--write') '**/*.{cjs,mjs,js,jsx,ts,tsx,json,yml}'",
+    "lint": "biome lint $([ $CI ] && echo '' || echo '--write')",
+    "format": "biome format $([ $CI ] && echo '' || echo '--write')",
     "spec": "vitest run",
     "verify": "npm run lint && npm run type-check && npm run format",
     "test": "npm run verify && npm run spec",
@@ -38,6 +38,7 @@
   },
   "homepage": "https://github.com/i-like-robots/simple-rate-limited-queue",
   "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
     "@types/node": "^26.6.12",
     "husky": "^9.1.6",
     "lint-staged": "^17.7.0",

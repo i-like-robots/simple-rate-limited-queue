@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeAll, afterAll, vitest } from 'vitest'
+import { afterAll, beforeAll, describe, expect, it, vitest } from 'vitest'
 import { RateLimitedQueue } from '../RateLimitedQueue'
 
 describe('RateLimitedQueue', () => {
@@ -157,7 +157,7 @@ describe('RateLimitedQueue', () => {
         vitest.fn(() => 5),
       ]
 
-      mockFns.map((fn) => queue.schedule(fn))
+      mockFns.map(fn => queue.schedule(fn))
 
       expect(mockFns[0]).toHaveBeenCalled()
       expect(mockFns[1]).toHaveBeenCalled()
@@ -180,7 +180,7 @@ describe('RateLimitedQueue', () => {
     })
 
     it('limits the maximum number of in progress operations', async () => {
-      const wait = (ms = 100) => new Promise((resolve) => setTimeout(resolve, ms))
+      const wait = (ms = 100) => new Promise(resolve => setTimeout(resolve, ms))
       const queue = new RateLimitedQueue({ maxInProgress: 2 })
       const mockFns = [
         vitest.fn(() => wait(3000).then(() => 0)),
@@ -191,7 +191,7 @@ describe('RateLimitedQueue', () => {
         vitest.fn(() => wait(100).then(() => 5)),
       ]
 
-      mockFns.map((fn) => queue.schedule(fn))
+      mockFns.map(fn => queue.schedule(fn))
 
       expect(mockFns[0]).toHaveBeenCalled()
       expect(mockFns[1]).toHaveBeenCalled()

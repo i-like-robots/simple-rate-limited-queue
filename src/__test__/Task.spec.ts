@@ -1,7 +1,7 @@
 import { describe, expect, it, vitest } from 'vitest'
-import { Task, Status } from '../Task'
+import { Status, Task } from '../Task'
 
-const wait = (ms = 100) => new Promise((resolve) => setTimeout(resolve, ms))
+const wait = (ms = 100) => new Promise(resolve => setTimeout(resolve, ms))
 
 describe('Task', () => {
   describe('constructor', () => {
