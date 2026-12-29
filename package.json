@@ -43,7 +43,7 @@
     "husky": "^9.1.6",
     "lint-staged": "^17.7.0",
     "pkgroll": "^2.29.0",
-    "typescript": "^7.1.2",
+    "typescript": "^6.0.2",
     "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
