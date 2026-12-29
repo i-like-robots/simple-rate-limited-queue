@@ -16,7 +16,7 @@
     }
   },
   "scripts": {
-    "build": "pkgroll",
+    "build": "tsdown -f esm,cjs",
     "type-check": "tsc --noEmit",
     "lint": "biome lint $([ $CI ] && echo '' || echo '--write')",
     "format": "biome format $([ $CI ] && echo '' || echo '--write')",
@@ -42,8 +42,8 @@
     "@types/node": "^26.6.12",
     "husky": "^9.1.6",
     "lint-staged": "^17.7.0",
-    "pkgroll": "^2.29.0",
-    "typescript": "^6.0.2",
+    "tsdown": "^0.23.13",
+    "typescript": "^7.1.2",
     "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
