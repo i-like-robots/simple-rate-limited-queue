@@ -4,9 +4,7 @@
 
 .editorconfig
 .lintstagedrc
-.prettierignore
-.prettierrc.json
-.tsbuildinfo
-eslint.config.mjs
+*.tsbuildinfo
+biome.json
 tsconfig.json
 vite.config.js
